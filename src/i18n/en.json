@@ -1,0 +1,657 @@
+{
+    "nav": {
+        "home": "Home",
+        "about": "About",
+        "services": "Services",
+        "team": "Team",
+        "contact": "Contact",
+        "contentHub": "Content Center",
+        "cta": "Request consultation",
+        "openMenu": "Open menu",
+        "closeMenu": "Close menu"
+    },
+    "language": {
+        "es": "ES",
+        "en": "EN",
+        "spanish": "Spanish",
+        "english": "English"
+    },
+    "common": {
+        "learnMore": "Learn more",
+        "contactUs": "Contact us",
+        "readMore": "Read more",
+        "viewAll": "View all",
+        "send": "Send",
+        "sending": "Sending...",
+        "success": "Success",
+        "error": "Error",
+        "loading": "Loading...",
+        "scroll": "Scroll",
+        "discoverMore": "Discover more",
+        "requestConsultation": "Request consultation",
+        "meetTeam": "Meet the team",
+        "contactNow": "Contact now",
+        "startNow": "Get started",
+        "startToday": "Start today",
+        "viewAllServices": "View all services",
+        "viewServices": "View services",
+        "viewAllNews": "View all news",
+        "openGoogleMaps": "Open in Google Maps",
+        "service": "Service"
+    },
+    "footer": {
+        "description": "Specialized consulting in operational efficiency and underground mine planning for the mining industry.",
+        "navigation": "Navigation",
+        "offices": "Our Offices",
+        "contact": "Contact",
+        "location": "Lima, Peru",
+        "contactSoon": "Contact details coming soon",
+        "rights": "All rights reserved",
+        "privacy": "Privacy policy",
+        "terms": "Terms of use"
+    },
+    "hero": {
+        "subtitle": "Specialized Mining Consulting",
+        "titlePart1": "Mining consulting",
+        "titleHighlight": "with high impact",
+        "imageAlt": "Mining operation",
+        "description": "We design technical strategies for underground and open-pit operations, focused on efficiency, safety, and sustainable profitability.",
+        "ctaPrimary": "Request consultation",
+        "ctaSecondary": "Explore services"
+    },
+    "homeTabs": {
+        "planning": {
+            "label": "Planning",
+            "title": "Strategic Planning",
+            "description": "We design comprehensive technical strategies for the development and growth of mining projects, from conceptual stages to operational consolidation. We integrate geological, metallurgical, and hydrogeological analyses, including geomechanical studies, to build clear roadmaps, reduce uncertainty, and support critical decisions with solid technical foundations and a long-term vision.",
+            "linkText": "View services"
+        },
+        "optimization": {
+            "label": "Optimization",
+            "title": "Operations Optimization",
+            "description": "We drive sustainable improvements in operational performance through process optimization, metallurgical recovery, and efficient resource use. We apply data-driven analysis, international benchmarking, and specialized diagnostics to increase productivity, reduce costs, and maximize the economic value of existing assets.",
+            "linkText": "Learn more"
+        },
+        "consulting": {
+            "label": "Consulting",
+            "title": "Specialized Consulting",
+            "description": "We provide independent technical advisory for investors, operators, and public entities that require expert and reliable judgment. Our multidisciplinary team brings experience in metallurgical processes, water management, and technical project evaluation, delivering rigorous analyses that support strategic decisions in complex environments.",
+            "linkText": "Request consultation"
+        },
+        "mobileAria": "Tab {{number}}"
+    },
+    "trustIndicators": {
+        "yearsExperience": "Years of experience",
+        "projectsCompleted": "Projects completed",
+        "satisfiedClients": "Satisfied clients",
+        "successRate": "Success rate",
+        "globalPresence": "international presence",
+        "specializedValue": "Consulting",
+        "specializedLabel": "specialized",
+        "globalValue": "Global"
+    },
+    "servicesPreview": {
+        "badge": "Specialized Services",
+        "title": "Our Services",
+        "titleMain": "Technical solutions",
+        "titleAccent": "for every stage",
+        "description": "Specialized solutions in underground mine planning and operational optimization"
+    },
+    "whyUs": {
+        "badge": "Our Strengths",
+        "title": "Why choose us?",
+        "subtitle": "Rigorous methodology and proven experience in the mining sector",
+        "diff1Title": "Capital Efficiency Focus",
+        "diff1Desc": "We design mining programs that maximize return on investment in both the short and long term.",
+        "diff2Title": "Mechanized Solutions",
+        "diff2Desc": "We offer highly mechanized and automated solutions to optimize mining operations.",
+        "diff3Title": "Proven Methodology",
+        "diff3Desc": "We use a rigorous selection and planning methodology that maximizes economic benefit.",
+        "methodologyTitle": "Lean Mining Methodology",
+        "methodologyDesc": "Our methodology initially focuses on understanding the entire mining context and deposit characteristics - fundamental information for selecting the appropriate exploitation method and establishing a solid mine plan with low extraction costs.",
+        "step1": "Comprehensive mining context assessment",
+        "step2": "Deposit characteristics analysis",
+        "step3": "Rigorous exploitation method selection",
+        "step4": "Optimized mine plan development",
+        "step5": "Implementation and continuous monitoring"
+    },
+    "whyUsCards": {
+        "badge": "Differentiator",
+        "title": "Why choose us?",
+        "reason1Title": "Proven international experience",
+        "reason1Desc": "Projects executed in more than 20 countries across 5 continents, with international standards.",
+        "reason2Title": "Technical and strategic focus",
+        "reason2Desc": "We combine technical rigor with strategic vision to generate solutions that impact project outcomes.",
+        "reason3Title": "Cost and process optimization",
+        "reason3Desc": "We identify opportunities for operational improvement and cost reduction using proven methodologies.",
+        "reason4Title": "Data-driven decisions",
+        "reason4Desc": "We use quantitative analysis, modeling, and rigorous methodology to support every recommendation."
+    },
+    "companies": {
+        "badge": "Proven Track Record",
+        "title": "Backed by Experience",
+        "subtitle": "Our consultants have worked at the most important mining operations across Latin America",
+        "bottomNote": "<strong>20 years</strong> of combined experience in world-class mining operations",
+        "openSite": "Open {{company}} website",
+        "logoAlt": "Logo of {{company}}"
+    },
+    "news": {
+        "badge": "Latest News",
+        "title": "News & Events"
+    },
+    "cta": {
+        "badge": "Specialized Consulting",
+        "titlePart1": "Ready to optimize your",
+        "titleHighlight": "mining operation?",
+        "description": "Let's discuss how we can help you maximize the economic benefit of your project with our proven methodology.",
+        "stat1": "+50 successful projects",
+        "stat2": "7 countries",
+        "stat3": "Specialized team"
+    },
+    "locationMap": {
+        "badge": "Our Location",
+        "title": "Find us in",
+        "titleHighlight": "Arequipa",
+        "description": "Visit us at our offices or contact us to schedule a meeting",
+        "mainOffice": "Main Office",
+        "address": "Address",
+        "easyAccess": "Easy access",
+        "easyAccessDesc": "Central area with parking"
+    },
+    "servicesPage": {
+        "hero": {
+            "subtitle": "Our Services",
+            "titlePart1": "Mining",
+            "titleHighlight": "Consulting Services",
+            "description": "Specialized solutions in underground planning, operational optimization, and value maximization for mining projects.",
+            "feature1": "Mine design",
+            "feature2": "Cost analysis",
+            "feature3": "KPIs"
+        },
+        "intro": {
+            "badge": "Our Approach",
+            "textPart1": "We develop mining strategies that transform technical complexity into tangible economic results. Our approach combines",
+            "textHighlight": "methodological rigor",
+            "textPart2": "with decades of operational experience to deliver plans that maximize the return on every project."
+        },
+        "services": {
+            "mineDesign": {
+                "title": "Underground and Open Pit Mine Design",
+                "shortDescription": "Design engineering for underground and open-pit operations.",
+                "description": "We develop economically and technically optimized mine designs, integrating geological, geomechanical, and hydrogeological modeling to define optimal extraction geometry. Our approach prioritizes maximizing mining asset value with the highest standards of safety and operational sustainability.",
+                "feature1": "Open pit design, bench sequencing, and economic optimization",
+                "feature2": "Underground mine design and exploitation method selection",
+                "feature3": "Geomechanical modeling and access infrastructure, ramps, and galleries",
+                "feature4": "Ventilation, drainage, ground support, and sustainability systems"
+            },
+            "costAnalysis": {
+                "title": "Cost Analysis",
+                "shortDescription": "Strategic evaluation of operating, process plant, and capital costs.",
+                "description": "We perform strategic analysis of cost structures in mine and process plant operations, identifying key cost drivers and operational gaps. We assess OPEX and CAPEX with a focus on improvement and optimization opportunities, benchmarking against comparable operations to maximize economic efficiency at each stage of the production process.",
+                "feature1": "Process plant cost analysis and unit costs by stage",
+                "feature2": "Cost driver identification and operational gap analysis",
+                "feature3": "Comprehensive OPEX and CAPEX optimization",
+                "feature4": "Benchmarking with similar operations and improvement strategies"
+            },
+            "kpiImplementation": {
+                "title": "KPI Implementation",
+                "shortDescription": "Comprehensive operational performance management in mine, plant, and water resources.",
+                "description": "We design and implement key performance indicator systems for comprehensive mining operations management. Our team includes specialists in Metallurgy, Hydrogeology, Mine Planning, and Operations Management, enabling accurate technical and financial metrics in mine, process plant, and water resource management, and supporting data-driven decision-making for continuous improvement.",
+                "feature1": "Operational and strategic KPIs in mining, metallurgy, and hydrogeology",
+                "feature2": "Integrated management dashboards with technical and financial indicators",
+                "feature3": "Measurement systems, automated reporting, and continuous improvement",
+                "feature4": "Operations management focused on planning and performance"
+            },
+            "minePlanning": {
+                "title": "General Mine Planning",
+                "shortDescription": "Strategic mining business planning with technical-financial integration.",
+                "description": "We develop mine plans using an approved methodology that integrates technical vision with business financial objectives. From short-term planning to Life of Mine, we design and detail programs that optimize mining asset value while considering operational, market, and capital constraints, ensuring full technical-financial integration.",
+                "feature1": "Strategic mining business planning with an approved methodology",
+                "feature2": "Integrated short-, medium-, and long-term planning",
+                "feature3": "Designed and detailed mine plan development",
+                "feature4": "Mining asset value optimization and cut-off grade strategy"
+            },
+            "metallurgicalProcesses": {
+                "title": "Metallurgical Processes",
+                "shortDescription": "Recovery and cost optimization in process plants with measurable economic impact.",
+                "description": "We maximize recovery and reduce costs through rapid diagnostics, independent audits, and circuit optimization with measurable economic impact. We support strategic decisions (CAPEX/OPEX) and continuous improvement in gold, copper, and flotation operations.",
+                "feature1": "Rapid diagnostics and independent plant audits",
+                "feature2": "Metallurgical circuit and recovery optimization",
+                "feature3": "Strategic CAPEX/OPEX analysis in process plants",
+                "feature4": "Continuous improvement in gold, copper, and flotation operations"
+            },
+            "hydrogeologyWaterManagement": {
+                "title": "Applied Hydrogeology and Mine Water Management",
+                "shortDescription": "Groundwater management with hydrogeological modeling and environmental compliance.",
+                "description": "We manage groundwater in mining operations through aquifer characterization, pump tests, hydrogeological modeling and water balances. We reduce operational risks, optimize water resources and ensure environmental compliance with solutions tailored to each project.",
+                "feature1": "Aquifer characterization and pump tests",
+                "feature2": "Conceptual and numerical hydrogeological modeling",
+                "feature3": "Water balances and dewatering management",
+                "feature4": "Water quality assessment and environmental compliance"
+            }
+        },
+        "methodology": {
+            "badge": "Our Process",
+            "titlePart1": "Proven",
+            "titleHighlight": "Methodology",
+            "description": "Our methodology starts with a deep understanding of the mining context and deposit characteristics - fundamental information for selecting the appropriate exploitation method and establishing a solid mine plan.",
+            "step1Title": "Diagnosis",
+            "step1Desc": "Comprehensive evaluation of the deposit, operational context, and technical-economic variables",
+            "step2Title": "Evaluation",
+            "step2Desc": "Technical-economic analysis and selection of the optimal exploitation method",
+            "step3Title": "Design",
+            "step3Desc": "Development of a designed and detailed mine plan with technical-financial integration",
+            "step4Title": "Implementation",
+            "step4Desc": "Specialized support in execution, control, and operational adjustments"
+        },
+        "cta": {
+            "badge": "Get started",
+            "titlePart1": "Ready to optimize your",
+            "titleHighlight": "operation?",
+            "description": "Our specialist team is prepared to analyze your project and develop tailored solutions aligned with your objectives."
+        }
+    },
+    "aboutPage": {
+        "hero": {
+            "subtitle": "About Us",
+            "titlePart1": "We are Lean Mining",
+            "titleHighlight": "",
+            "titlePart2": "Consulting",
+            "description": "Specialized consulting in underground mine planning with a focus on optimization, sustainability, and operational excellence.",
+            "latinAmerica": "Latin America",
+            "regionalReach": "Regional reach",
+            "excellence": "Excellence",
+            "provenMethodology": "Proven methodology",
+            "yearsExperience": "Years of experience",
+            "combinedTeam": "Combined team experience",
+            "countries": "Countries",
+            "ofOperation": "Of operation",
+            "projects": "Projects",
+            "completed": "Completed",
+            "certified": "Certified",
+            "qualitySafety": "In quality and safety",
+            "imageAlt": "Underground mining operation",
+            "stats": {
+                "yearsLabel": "Years of experience",
+                "yearsSubLabel": "In the mining industry",
+                "countriesLabel": "Countries",
+                "countriesSubLabel": "With active operations",
+                "projectsLabel": "Projects",
+                "projectsSubLabel": "Successfully delivered",
+                "certifiedLabel": "Certified",
+                "certifiedSubLabel": "In quality and safety"
+            },
+            "descriptionLine1": "High-level technical consulting in mine planning, metallurgical processes, and hydrogeology.",
+            "descriptionLine2": "We drive operational optimization, sustainability, and technical excellence at every stage of the mining cycle."
+        },
+        "methodology": {
+            "badge": "Our Methodology",
+            "titlePart1": "A rigorous approach for",
+            "titleHighlight": "exceptional results",
+            "description": "Our proven methodology ensures that every project receives the attention and detailed analysis needed to achieve its objectives.",
+            "step1Title": "Deposit Analysis",
+            "step1Desc": "We deeply understand the geological context, deposit characteristics, and specific operating conditions of each project.",
+            "step2Title": "Optimal Method Selection",
+            "step2Desc": "We evaluate and select the most suitable mining method, considering technical, economic, and safety factors to maximize project value.",
+            "step3Title": "Implementation and Optimization",
+            "step3Desc": "We develop detailed mine plans and support implementation with a focus on operational efficiency, cost reduction, and continuous improvement.",
+            "step4Title": "Metallurgical Processes",
+            "step4Desc": "We maximize recovery and reduce costs through rapid diagnostics, independent audits, and circuit optimization with measurable economic impact. We support strategic CAPEX/OPEX decisions and continuous improvement in gold, copper, and flotation operations.",
+            "step5Title": "Applied Hydrogeology and Mine Water Management",
+            "step5Desc": "We manage groundwater in mining operations through aquifer characterization, pump tests, hydrogeological modeling and water balances. We reduce operational risks, optimize water resources and ensure environmental compliance with solutions tailored to each project."
+        },
+        "sustainability": {
+            "badge": "Sustainability",
+            "titlePart1": "Environment and",
+            "titleHighlight": "responsibility",
+            "description": "We believe in the balance between operational efficiency and environmental stewardship. Our solutions integrate sustainable practices that ensure the long-term viability of every mining operation.",
+            "feature1Title": "Operational Balance",
+            "feature1Desc": "We balance prices and costs with flexible and efficient operational responses.",
+            "feature2Title": "Resource Efficiency",
+            "feature2Desc": "We optimize natural resource usage while minimizing environmental impact.",
+            "feature3Title": "Long-Term Vision",
+            "feature3Desc": "We design plans that ensure future economic and environmental viability.",
+            "commitment": "Environmental Commitment",
+            "responsibleOps": "Responsible operations"
+        },
+        "expertise": {
+            "badge": "Areas of Expertise",
+            "titlePart1": "Specialized services for",
+            "titleHighlight": "the mining industry",
+            "description": "We offer comprehensive solutions covering the entire lifecycle of mining operations, from planning to optimization.",
+            "area1Title": "Mine Design and Planning",
+            "area1Desc": "We develop efficient mine designs and programs that maximize value extraction while optimizing operating costs.",
+            "area2Title": "Open Pit to Underground Transition",
+            "area2Desc": "Expertise in transitioning open-pit operations to underground mining, optimizing sequence and minimizing risks.",
+            "area3Title": "Mechanization and Automation",
+            "area3Desc": "We implement mechanization and automation solutions that increase productivity and operational safety.",
+            "area4Title": "Concentrator Plant Processes and Applied Metallurgy",
+            "area4Desc": "We optimize metallurgical processes to maximize value per processed ton. We apply rapid diagnostics and technical analysis to identify gaps, improve recoveries, and reduce costs through actionable solutions with measurable financial impact.",
+            "area5Title": "Applied Hydrogeology and Mine Water Management",
+            "area5Desc": "We develop applied hydrogeology solutions for mining, infrastructure, and energy projects. We integrate studies, modeling, and dewatering systems to manage water risks, optimize water resources, and support operational decisions with strong technical foundations and regulatory compliance."
+        },
+        "philosophy": {
+            "badge": "OUR PHILOSOPHY",
+            "title": "Corporate",
+            "titleAccent": "Philosophy",
+            "description": "The purpose that guides every decision, every design, and every relationship with our clients.",
+            "missionLabel": "Mission",
+            "visionLabel": "Vision",
+            "missionTag": "Purpose",
+            "visionTag": "Aspiration",
+            "missionText": "To comprehensively maximize the economic and operational benefit of our clients' mining projects through the systematic elimination of waste in design processes, the rigorous application of geological-geomechanical knowledge, and the integration of cutting-edge methodologies that guarantee predictable, highly profitable mine planning with optimal extraction costs.",
+            "visionText": "To be recognized globally by 2032 as the leading consulting firm in mine planning innovation, distinguished by the integration of advanced technologies and agile methodologies that transform the extractive industry toward a model of maximum capital efficiency, resilience to market volatility, and an impeccable balance with the socio-environmental context."
+        },
+        "cta": {
+            "badge": "Start today",
+            "titlePart1": "Ready to optimize your",
+            "titleHighlight": "mining operation?",
+            "description": "Our team of experts is ready to help you achieve your production and profitability goals.",
+            "stat1": "+50 projects",
+            "stat2": "7 countries",
+            "stat3": "+70 years experience",
+            "button": "View Services"
+        }
+    },
+    "contactPage": {
+        "hero": {
+            "subtitle": "Contact",
+            "titlePart1": "Let's discuss your",
+            "titleHighlight": "next project",
+            "description": "We are ready to help you optimize your mining operations"
+        },
+        "map": {
+            "badge": "Our Offices",
+            "titlePart1": "Presence in",
+            "titleHighlight": "the Americas",
+            "description": "Select an office to view its location on the map.",
+            "offices": {
+                "peru": {
+                    "country": "Peru",
+                    "city": "Arequipa",
+                    "address": "Av. Colonial 601, Ampliacion Paucarpata",
+                    "fullAddress": "Arequipa, Peru"
+                },
+                "mexico": {
+                    "country": "Mexico",
+                    "city": "Chihuahua",
+                    "address": "Privada Jose Maria Morelos y Pavon 1820",
+                    "fullAddress": "Chihuahua, Chihuahua 31020, Mexico"
+                }
+            }
+        },
+        "experience": {
+            "badge": "Our experience",
+            "title": "We transform the efficiency of your mining operation",
+            "description": "With over 20 years of experience, our team of specialized consultants is ready to take your project to the next level.",
+            "stat1Value": "7 countries",
+            "stat1Label": "of operation",
+            "stat2Value": "+30 projects",
+            "stat2Label": "completed",
+            "stat3Value": "+20 years",
+            "stat3Label": "of experience"
+        },
+        "cta": {
+            "title": "Explore our knowledge applied in real projects",
+            "description": "Discover technical content, strategic collaborations and shared experiences with companies that are part of our mining and innovation ecosystem.",
+            "button": "Go to Content Hub"
+        },
+        "form": {
+            "title": "Send us a message",
+            "subtitle": "Fill out the form and we will get in touch with you.",
+            "name": "Full name",
+            "email": "Corporate email",
+            "company": "Company",
+            "phone": "Contact phone",
+            "recipient": "Contact person",
+            "service": "Service of interest",
+            "message": "Message",
+            "selectService": "Select a service",
+            "mineDesign": "Mine Design",
+            "costAnalysis": "Cost Analysis",
+            "kpiImplementation": "KPI Implementation",
+            "minePlanning": "Mine Planning",
+            "other": "Other",
+            "namePlaceholder": "Enter your name",
+            "emailPlaceholder": "email@company.com",
+            "companyPlaceholder": "Your company name",
+            "phonePlaceholder": "+51 999 000 000",
+            "messagePlaceholder": "Briefly describe your project or inquiry...",
+            "submitButton": "Send message",
+            "submitting": "Sending message...",
+            "successTitle": "Message sent",
+            "successMessage": "Thank you for contacting us. We will respond shortly.",
+            "sendAnother": "Send another message",
+            "privacyNotice": "By submitting this form, you accept our privacy policy.",
+            "errorSending": "Error sending message",
+            "connectionError": "Connection error while sending message",
+            "mailtoSubject": "Website contact - {{name}}",
+            "mailtoSuccessTitle": "Email ready to send",
+            "mailtoSuccessMessage": "We opened your email client with the message ready. If it didn't open, email us at {{email}}.",
+            "metallurgy": "Concentrator Plant Processes and Applied Metallurgy",
+            "hydrogeology": "Applied Hydrogeology and Mine Water Management",
+            "recipients": {
+                "persona1": "Luis Enrique Zevallos Paredes",
+                "persona2": "Wilber Martin Manrique Valdivia",
+                "persona3": "Luis Felipe Talaverano Cardenas",
+                "persona4": "Antonio Gonzalez Reyes"
+            }
+        },
+        "info": {
+            "emailLabel": "Email",
+            "phoneLabel": "Phone",
+            "locationLabel": "Location",
+            "locationSoon": "Location coming soon",
+            "businessHours": "Business hours",
+            "weekdays": "Monday - Friday",
+            "saturday": "Saturday",
+            "timezone": "Peru Time (GMT-5)",
+            "whatsappMessage": "Hello, I would like to receive specialized advisory for my mining project."
+        }
+    },
+    "teamPage": {
+        "hero": {
+            "badge": "Our Team",
+            "titlePart1": "Experts who",
+            "titleHighlight": "drive results",
+            "description": "Professionals with decades of experience in world-class mining operations, committed to excellence and continuous improvement in every project."
+        },
+        "grid": {
+            "title": "Specialized Consultants",
+            "titleMain": "Specialized",
+            "titleAccent": "Consultants",
+            "description": "A multidisciplinary team with proven experience in the leading mining operations across Latin America."
+        },
+        "cta": {
+            "title": "Need specialized advisory?",
+            "description": "Our team is ready to analyze your challenges and develop tailored solutions for your operation.",
+            "button": "Contact the team"
+        }
+    },
+    "aboutPreview": {
+        "badge": "Global mining consulting",
+        "titleMain": "Technical consulting",
+        "titleAccent": "with a global vision",
+        "description": "With 20 years of combined global experience, our Geology and Mining consultants provide comprehensive technical consulting services: due diligence, mineral resource evaluation, exploration management, and reporting under JORC and NI 43-101. We develop mine plans, pre-feasibility studies, mineral processing, and metallurgical studies for operations in South and North America, covering commodities such as iron, coal, copper, gold, silver, bauxite, nickel, chromium, zinc, manganese, and zeolites.",
+        "highlights": [
+            "20 years of combined experience",
+            "JORC / NI 43-101 reporting",
+            "Projects in South and North America"
+        ]
+    },
+    "featuredContent": {
+        "badge": "Resources",
+        "title": "Featured Content",
+        "description": "Knowledge and resources on Lean methodology applied to the mining industry",
+        "readMore": "Read more",
+        "readTime": "{{time}} read",
+        "art1Title": "Lean methodology applied to mining",
+        "art1Excerpt": "Discover how Lean principles transform operational efficiency in underground mining projects, reducing waste and maximizing value.",
+        "art1Category": "Methodology",
+        "art1Time": "5 min",
+        "art2Title": "Optimal selection of mining methods",
+        "art2Excerpt": "A guide on how to choose the right mining method based on deposit characteristics and economic objectives.",
+        "art2Category": "Technical",
+        "art2Time": "8 min",
+        "art3Title": "The future of underground mining",
+        "art3Excerpt": "Trends in automation, mechanization and technology that are redefining the mining industry globally.",
+        "art3Category": "Industry",
+        "art3Time": "6 min"
+    },
+    "contentHub": {
+        "badge": "Content Hub",
+        "titleMain": "Publications and",
+        "titleAccent": "Videos",
+        "description": "Open publications and videos in an external window to review technical and promotional content.",
+        "openWindow": "Open window",
+        "publications": {
+            "title": "Publications",
+            "description": "Access articles, technical notes, and specialized content relevant to the mining industry."
+        },
+        "videos": {
+            "title": "Videos",
+            "description": "Explore audiovisual content and partner promotional material in an external window."
+        }
+    },
+    "homeLocation": {
+        "badge": "International Presence",
+        "titleMain": "Our",
+        "titleAccent": "offices",
+        "description": "We operate from Peru and Mexico to support projects across the Americas.",
+        "officeLabel": "Office",
+        "mapTitle": "Lean Mining Consulting Office - {{country}}",
+        "offices": {
+            "peru": {
+                "country": "Peru",
+                "city": "Arequipa",
+                "address": "Av. Colonial 601, Ampliacion Paucarpata",
+                "fullAddress": "Arequipa, Peru"
+            },
+            "mexico": {
+                "country": "Mexico",
+                "city": "Chihuahua",
+                "address": "Calle Privada Jose Maria Morelos y Pavon 1820",
+                "fullAddress": "Chihuahua, Chihuahua 31020, Mexico"
+            }
+        }
+    },
+    "terms": {
+        "hero": {
+            "title1": "Terms and",
+            "title2": "Conditions",
+            "subtitle": "By accessing and using this website, you agree to the present terms and conditions of use of Lean Mining Consulting."
+        },
+        "sections": [
+            {
+                "id": "01",
+                "title": "Site Usage",
+                "content": "The content published on this site is informational and corporate in nature. Misuse of information, branding, design, or graphic elements is not permitted."
+            },
+            {
+                "id": "02",
+                "title": "Intellectual Property",
+                "content": "All texts, images, logos, and materials on this site are the property of Lean Mining Consulting or are used with authorization."
+            },
+            {
+                "id": "03",
+                "title": "Limitation of Liability",
+                "content": "Lean Mining Consulting does not guarantee that the site is free from errors or interruptions, and assumes no liability for damages resulting from the use of this website."
+            },
+            {
+                "id": "04",
+                "title": "Modifications",
+                "content": "We reserve the right to update these terms at any time to keep the information aligned with our operations."
+            }
+        ],
+        "footer": {
+            "rights": "All rights reserved.",
+            "location": "Arequipa, Peru"
+        }
+    },
+    "privacy": {
+        "hero": {
+            "title1": "Privacy",
+            "title2": "Policy",
+            "subtitle": "At Lean Mining Consulting we protect the privacy of the data you share through our forms and contact channels."
+        },
+        "sections": [
+            {
+                "id": "01",
+                "title": "Data We Collect",
+                "content": "We may collect your name, corporate email, company, phone number, and message content when you submit an inquiry through the site."
+            },
+            {
+                "id": "02",
+                "title": "Use of Information",
+                "content": "We use this data exclusively to respond to inquiries, coordinate commercial contact, and improve customer service."
+            },
+            {
+                "id": "03",
+                "title": "Security",
+                "content": "We apply reasonable measures to protect information against unauthorized access, loss, or misuse."
+            },
+            {
+                "id": "04",
+                "title": "User Rights",
+                "content": "You may request the update or deletion of your data by contacting us through our official communication channels."
+            }
+        ],
+        "footer": {
+            "rights": "All rights reserved.",
+            "location": "Arequipa, Peru"
+        }
+    },
+    "sociosPage": {
+        "hero": {
+            "eyebrow": "Strategic Alliances",
+            "title": "Companies driving our ecosystem",
+            "description": "We collaborate with specialized companies that strengthen our technical and technological capabilities, providing innovative solutions that complement our consulting services."
+        },
+        "ebogeotech": {
+            "description": "Company specialized in geotechnics and applied engineering services for mining and infrastructure projects. Provides technical expertise in ground stability, geotechnical monitoring and field solutions."
+        },
+        "zoluzion": {
+            "description": "Technology company focused on digital solutions and innovation for the mining and business sector. Develops tools that optimize operational processes and facilitate data-driven decision making."
+        },
+        "visitSite": "Visit site"
+    },
+    "contentCenter": {
+        "hero": {
+            "eyebrow": "Content Center",
+            "titlePart1": "Content",
+            "titleAccent": "Center",
+            "subtitle": "Companies and solutions driving our technical ecosystem through innovation, collaboration and hands-on experience in real-world projects."
+        },
+        "partners": {
+            "eyebrow": "Featured Companies",
+            "title": "Companies that power",
+            "titleLine2": "our ecosystem",
+            "description": "We collaborate with specialized companies that strengthen our technical and technological capabilities, bringing innovative solutions that complement our consulting services.",
+            "visitSite": "Visit site",
+            "ebogeotech": {
+                "tagline": "Geotechnics and applied engineering",
+                "description": "Company specialized in geotechnics and applied engineering services for mining and infrastructure projects. Provides technical expertise in ground stability, geotechnical monitoring and field solutions."
+            },
+            "idimineria": {
+                "tagline": "Engineering and development for mining",
+                "description": "Company specialized in solutions, services and innovation for the mining industry. It contributes technical capabilities and applied content that complement our collaboration and sector development ecosystem.",
+                "videoBadge": "New 2026 · 1:22 min",
+                "videoTitle": "IDIMINERIA institutional video",
+                "videoHint": "Play without leaving the page",
+                "playVideo": "Play IDIMINERIA video"
+            },
+            "zoluzion": {
+                "tagline": "Digital solutions for mining",
+                "description": "Technology company focused on digital solutions and innovation for the mining and business sector. Develops tools that optimize operational processes and facilitate data-driven decision making."
+            },
+            "sainpro": {
+                "tagline": "Engineering and industrial solutions",
+                "description": "Company specialized in engineering and industrial solutions for the mining and infrastructure sector. Provides specialized technical services that complement our capabilities in high-impact projects."
+            },
+            "bullminer": {
+                "tagline": "Digital platform for mining",
+                "description": "Technology platform focused on the management and optimization of mining operations. Provides digital tools that facilitate monitoring, analysis and decision-making in mining sector projects."
+            }
+        }
+    }
+}
